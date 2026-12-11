@@ -1,11 +1,12 @@
-const CACHE = 'astrokiwi-v1';
+const CACHE = 'astrokiwi-v2';
 const ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
   './icon-180.png',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './app.html'
 ];
 
 self.addEventListener('install', (e) => {

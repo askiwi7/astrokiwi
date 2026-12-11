@@ -158,8 +158,12 @@
     var standalone = window.navigator.standalone === true ||
                      window.matchMedia('(display-mode: standalone)').matches;
 
-    if (isIOS && !standalone) {
+        if (isIOS && !standalone) {
       document.body.classList.add('locked');
+    } else {
+      var outro_html = 'app.html';   
+      var tempo  = 2000;         
+      setTimeout(function () { location.replace(outro_html); }, tempo);
     }
 
     ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (e) {
